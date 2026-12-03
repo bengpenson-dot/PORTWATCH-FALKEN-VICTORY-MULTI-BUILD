@@ -1,0 +1,12 @@
+target/
+node_modules/
+__pycache__/
+.env
+.env.*
+*.exe
+*.dll
+*.rar
+*.zip
+*.log
+*.pem
+*.pfx
